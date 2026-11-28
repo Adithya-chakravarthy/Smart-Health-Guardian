@@ -1,0 +1,15 @@
+# your Wi-Fi password lives here
+firmware/smart_health_guardian/secrets.h
+
+# host test binary
+firmware/test_host/test_logic
+
+# python / editors / OS
+__pycache__/
+*.pyc
+build/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
